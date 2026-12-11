@@ -761,7 +761,7 @@ if command -v zip >/dev/null 2>&1; then
     found_any=1
     text_p 'Texto oculto extraído (primeiras 20 linhas; íntegra no registro técnico, item [11]):' "$B"
     grep -v '^--- ' "$temp_dir/hidden_text.txt" | head -n 20 | while IFS= read -r t; do
-      [[ -n "$t" ]] && out_p '<w:spacing w:after="60"/><w:ind w:left="360"/>' "$(R "“$t”" '<w:i/><w:iCs/>')"
+      [[ -n "$t" ]] && out_p '<w:spacing w:after="60"/><w:ind w:left="360"/>' "$(R "“${t}”" '<w:i/><w:iCs/>')"
     done
   elif [[ -n "$vanish_parts" || "$hidden_styles" != '|' ]]; then
     found_any=1

@@ -85,7 +85,7 @@ O próprio relatório registra a versão e o SHA-256 do script utilizado.
 
 | Versão | SHA-256 de `triagem_docx_macos.sh` |
 |---|---|
-| 1.2 (atual) | `0d1dfaa09f9e3a2d7753f9661318a8df6658b84687dbba54352232481a88b875` |
+| 1.2 (atual) | `d0a193dd78c9d78becd798f22182a641f50791f4d2b396d017bb38f173cd5189` |
 | 1.1 | `cad368cff77a5b5dcc2bdd35c57ad9c0aa17a8175ec34c3c19b95dd24e6d7cf9` |
 | [1.0](https://github.com/angelakretschmann/triagem-docx-pericial/releases/tag/v1.0) | `8bb81069102d384fbf55290b8e9e2bb6a2cdb6d0b72662828283ce99483aafda` |
 
